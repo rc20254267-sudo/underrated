@@ -2,7 +2,7 @@
 
 ## Phase 1 — MVP
 - [x] Stage 1: Foundation (Next.js, TypeScript, Tailwind, Supabase client helpers)
-- [ ] Stage 2: Design system and landing page
+- [x] Stage 2: Design system and landing page
 - [ ] Stage 3: Database and row-level security
 - [ ] Stage 4: Authentication and audience-to-poet upgrade
 - [ ] Stage 5: Poetry Studio
